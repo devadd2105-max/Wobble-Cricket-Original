@@ -6,7 +6,9 @@
 <title>Wobble Cricket</title>
 <style>
   body{margin:0;background:#14213d;color:#fff;font-family:system-ui,sans-serif;text-align:center}
-  canvas{width:min(96vw,900px);touch-action:none;border-radius:8px;cursor:crosshair}
+  canvas{width:min(96vw,900px,(100vh - 130px)*1.8);min-width:min(96vw,320px);touch-action:none;border-radius:8px;cursor:crosshair}
+  /* short screens (a phone on its side): drop the heading so the whole picture fits */
+  @media (max-height:500px){h1{display:none}p{margin:4px;font-size:13px}canvas{width:min(96vw,900px,(100vh - 50px)*1.8)}}
 </style>
 </head>
 <body>
